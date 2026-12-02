@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html">My Portfolio</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a class="active" href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page narrow">
+    <section class="page-heading">
+      <p class="eyebrow">PERSONAL INFORMATION</p>
+      <h1>My Bio-data</h1>
+      <p>Personal and educational details.</p>
+    </section>
+
+    <section class="panel biodata-card">
+      <div class="bio-top">
+        <div class="avatar large">YN</div>
+        <div><h2>[Your Name]</h2><p class="muted">Student</p></div>
+      </div>
+      <dl class="details">
+        <div><dt>Full Name</dt><dd>[Your Full Name]</dd></div>
+        <div><dt>Date of Birth</dt><dd>[DD / MM / YYYY]</dd></div>
+        <div><dt>Gender</dt><dd>[Your Gender]</dd></div>
+        <div><dt>Nationality</dt><dd>Indian</dd></div>
+        <div><dt>Languages Known</dt><dd>[Language 1], [Language 2]</dd></div>
+        <div><dt>Address</dt><dd>[Your Address]</dd></div>
+        <div><dt>Email</dt><dd>your.email@example.com</dd></div>
+        <div><dt>Mobile Number</dt><dd>+91 XXXXX XXXXX</dd></div>
+        <div><dt>Educational Qualification</dt><dd>[Your Current Course / Qualification]</dd></div>
+        <div><dt>Hobbies</dt><dd>[Your Hobbies]</dd></div>
+      </dl>
+      <div class="declaration">
+        <h3>Declaration</h3>
+        <p>I hereby declare that the information provided above is true and correct to the best of my knowledge.</p>
+        <p class="signature">Signature: __________________</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> [Your Name] · <a href="index.html">Back to Home</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html">My Portfolio</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="hero-card">
+      <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+      <h1>Hello, I'm <span>[Your Name]</span></h1>
+      <p class="lead">A student passionate about learning, technology and building useful things.</p>
+      <p>This website contains my resume and personal bio-data. Use the links below to explore the pages.</p>
+      <div class="actions">
+        <a class="button" href="resume.html">View Resume</a>
+        <a class="button button-outline" href="biodata.html">View Bio-data</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> [Your Name] · Personal Website</p></footer>
+</body>
+</html>

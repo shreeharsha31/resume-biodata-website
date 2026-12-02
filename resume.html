@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html">My Portfolio</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-heading">
+      <p class="eyebrow">CAREER PROFILE</p>
+      <h1>My Resume</h1>
+      <p>A brief overview of my education, skills and interests.</p>
+    </section>
+
+    <div class="resume-layout">
+      <aside class="panel sidebar">
+        <div class="avatar">YN</div>
+        <h2>[Your Name]</h2>
+        <p class="muted">Student · [Your Department]</p>
+        <hr>
+        <h3>Contact</h3>
+        <p>Email: your.email@example.com</p>
+        <p>Phone: +91 XXXXX XXXXX</p>
+        <p>Location: Your City, India</p>
+        <h3>Skills</h3>
+        <ul class="clean-list">
+          <li>HTML and CSS</li><li>JavaScript</li><li>C Programming</li><li>Python</li>
+        </ul>
+      </aside>
+
+      <div class="content-column">
+        <section class="panel">
+          <h2>Career Objective</h2>
+          <p>To learn new technologies, improve my technical skills and contribute to meaningful projects while growing as a professional.</p>
+        </section>
+        <section class="panel">
+          <h2>Education</h2>
+          <div class="timeline-item">
+            <h3>Bachelor of Engineering – [Branch]</h3>
+            <p class="muted">[College Name] · [Year – Present]</p>
+            <p>Currently pursuing undergraduate studies.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Pre-University / Class XII</h3>
+            <p class="muted">[Institution Name] · [Year]</p>
+            <p>[Percentage / CGPA]</p>
+          </div>
+          <div class="timeline-item">
+            <h3>SSLC / Class X</h3>
+            <p class="muted">[School Name] · [Year]</p>
+            <p>[Percentage / CGPA]</p>
+          </div>
+        </section>
+        <section class="panel">
+          <h2>Projects</h2>
+          <div class="timeline-item">
+            <h3>[Project Title]</h3>
+            <p>Briefly describe the project, the tools used and your contribution.</p>
+          </div>
+        </section>
+        <section class="panel">
+          <h2>Strengths & Interests</h2>
+          <p>Problem solving, teamwork, communication, continuous learning and exploring technology.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer><p>© <span id="year"></span> [Your Name] · <a href="index.html">Back to Home</a></p></footer>
+</body>
+</html>
